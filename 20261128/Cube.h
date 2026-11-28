@@ -1,0 +1,23 @@
+#pragma once
+#include"Dxlib.h"
+class Cube
+{
+private:
+	VECTOR position;
+	VECTOR initialPosition;
+
+	float size;
+	unsigned int color;
+public:
+	Cube(VECTOR position, float size, unsigned int color);
+
+	void Move(float x, float y, float z);
+
+	void Draw() const;
+
+	void Reset();
+
+	VECTOR GetPosition() const;
+
+};
+
