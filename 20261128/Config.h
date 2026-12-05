@@ -16,6 +16,7 @@ namespace Config
 	constexpr float CAMERA_Y = 250.0f;
 	constexpr float CAMERA_Z = -800.0f;
 
+	//ƒJƒƒ‰‚Ì’‹“_
 	constexpr float TARGET_X = 0.0f;
 	constexpr float TARGET_Y = 0.0f;
 	constexpr float TARGET_Z = 600.0f;

@@ -1,5 +1,6 @@
 #include "Cube.h"
 
+//コンストラクタ
 Cube::Cube(VECTOR position, float size, unsigned int color)
 {
 	this->position = position;
@@ -8,13 +9,16 @@ Cube::Cube(VECTOR position, float size, unsigned int color)
 	this->color = color;
 }
 
+//行列を使った移動
 void Cube::Move(float x, float y, float z)
 {
-	position.x += x;
-	position.y += y;
-	position.z += z;
+	MATRIX moveMatrix = MGetTranslate(VGet(x, y, z));
+
+	//現在の座標に移動行列を適用
+	position = VTransform(position, moveMatrix);
 }
 
+//Cubeの描画
 void Cube::Draw() const
 {
 	VECTOR minPosition = {
@@ -32,7 +36,7 @@ void Cube::Draw() const
 	DrawCube3D(
 		minPosition,
 		maxPosition,
-		color,color,
+		color,GetColor(0,0,0),
 		TRUE
 	);
 }
@@ -44,7 +48,5 @@ void Cube::Reset()
 
 VECTOR Cube::GetPosition() const
 {
-	
-
 	return position;
 }
