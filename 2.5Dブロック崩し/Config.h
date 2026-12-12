@@ -48,4 +48,12 @@ namespace Config
 	constexpr int SPECULAR_COLOR_G = 255;
 	constexpr int SPECULAR_COLOR_B = 255;
 
+	//ÉJÉâÅ[éÊìæ
+	inline unsigned int GetBallColor() { return GetColor(BALL_COLOR_R, BALL_COLOR_G, BALL_COLOR_B); }
+
+	inline unsigned int GetBarColor() { return GetColor(BAR_COLOR_R, BAR_COLOR_G, BAR_COLOR_B); }
+	
+	inline unsigned int GetBlockColor() { return GetColor(BLOCK_COLOR_R, BLOCK_COLOR_G, BLOCK_COLOR_B); }
+
+	inline unsigned int GetSpecularColor() { return GetColor(SPECULAR_COLOR_R, SPECULAR_COLOR_G, SPECULAR_COLOR_B); }
 }
