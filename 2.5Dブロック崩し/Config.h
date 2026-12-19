@@ -5,6 +5,8 @@ namespace Config
 	//スクリーンのサイズ
 	constexpr int SCREEN_WIDTH = 1280;
 	constexpr int SCREEN_HEIGHT = 720;
+
+	constexpr float FIXED_DELTA_TIME = 1.0f / 60.0f;
 	//プレイエリア（X:左右 Y:上下 Z:奥行）
 	constexpr float WALL_LEFT = -600.0f;
 	constexpr float WALL_RIGHT = 600.0f;
@@ -30,30 +32,7 @@ namespace Config
 	constexpr float BALL_RADIUS = 12.0f;
 	constexpr float BALL_SPEED = 420.0f;
 	constexpr float BALL_START_Y = -210.0f;
-	//ボールのカラー
-	constexpr int BALL_COLOR_R = 255;
-	constexpr int BALL_COLOR_G = 230;
-	constexpr int BALL_COLOR_B = 80;
-	//バーの色
-	constexpr int BAR_COLOR_R = 70;
-	constexpr int BAR_COLOR_G = 180;
-	constexpr int BAR_COLOR_B = 255;
-	//ブロックの色
-	constexpr int BLOCK_COLOR_R = 255;
-	constexpr int BLOCK_COLOR_G = 100;
-	constexpr int BLOCK_COLOR_B = 90;
 
-	//光沢（スペキュラー）の色
-	constexpr int SPECULAR_COLOR_R = 255;
-	constexpr int SPECULAR_COLOR_G = 255;
-	constexpr int SPECULAR_COLOR_B = 255;
+	constexpr int INITIAL_LIVES = 3;
 
-	//カラー取得
-	inline unsigned int GetBallColor() { return GetColor(BALL_COLOR_R, BALL_COLOR_G, BALL_COLOR_B); }
-
-	inline unsigned int GetBarColor() { return GetColor(BAR_COLOR_R, BAR_COLOR_G, BAR_COLOR_B); }
-	
-	inline unsigned int GetBlockColor() { return GetColor(BLOCK_COLOR_R, BLOCK_COLOR_G, BLOCK_COLOR_B); }
-
-	inline unsigned int GetSpecularColor() { return GetColor(SPECULAR_COLOR_R, SPECULAR_COLOR_G, SPECULAR_COLOR_B); }
 }

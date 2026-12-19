@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="2.5Dブロック崩し.vcxproj" />
+  <Project Path="2.5Dブロック崩し.vcxproj" Id="c2807929-d379-4e9b-bed2-00cef21ea2a0" />
 </Solution>
